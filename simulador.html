@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Simulador educativo para preencher etiquetas de identificação de alimentos."
+  >
+
+  <title>Simulador de Etiqueta | Projeto Rotulagem Educativa</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo-principal">
+    Pular para o conteúdo principal
+  </a>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html" aria-label="Página inicial do Projeto Rotulagem Educativa">
+        <span class="brand-icon" aria-hidden="true">▣</span>
+        <span>Projeto Rotulagem Educativa</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="tipos.html">Tipos de etiquetas</a></li>
+          <li><a href="simulador.html" aria-current="page">Simulador</a></li>
+          <li><a href="checklist.html">Checklist</a></li>
+          <li><a href="casos.html">Casos reais</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Prática guiada</p>
+
+        <h1>Simulador de etiqueta</h1>
+
+        <p class="page-description">
+          Preencha os campos como se estivesse identificando um alimento na rotina.
+          O objetivo é treinar a equipe para criar etiquetas claras, completas e fáceis de entender.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container simulator-layout">
+        <form class="simulator-form" aria-labelledby="titulo-formulario">
+          <div class="form-heading">
+            <p class="eyebrow">Preenchimento</p>
+            <h2 id="titulo-formulario">Dados da etiqueta</h2>
+            <p>
+              Use informações simples e objetivas. Uma boa etiqueta precisa responder:
+              o que é, quando foi feito ou aberto, até quando pode usar e quem fez.
+            </p>
+          </div>
+
+          <div class="form-group">
+            <label for="tipoEtiqueta">Tipo de etiqueta</label>
+            <select id="tipoEtiqueta" name="tipoEtiqueta" required>
+              <option value="">Selecione uma opção</option>
+              <option value="Produto aberto">Produto aberto</option>
+              <option value="Produto manipulado">Produto manipulado</option>
+              <option value="Descongelamento">Descongelamento</option>
+              <option value="Amostra">Amostra</option>
+            </select>
+            <p class="field-help">
+              Escolha a situação que aconteceu com o alimento.
+            </p>
+          </div>
+
+          <div class="form-group">
+            <label for="nomeProduto">Nome do produto ou preparação</label>
+            <input
+              type="text"
+              id="nomeProduto"
+              name="nomeProduto"
+              placeholder="Exemplo: frango desfiado"
+              required
+            >
+            <p class="field-help">
+              Escreva um nome que qualquer pessoa da equipe consiga entender.
+            </p>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dataProcesso">Data</label>
+              <input
+                type="date"
+                id="dataProcesso"
+                name="dataProcesso"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="horaProcesso">Horário</label>
+              <input
+                type="time"
+                id="horaProcesso"
+                name="horaProcesso"
+              >
+            </div>
+          </div>
+
+          <div class="form-group">
+  <label for="validadeProduto">Data de validade ou prazo de uso</label>
+  <input
+    type="date"
+    id="validadeProduto"
+    name="validadeProduto"
+    required
+  >
+  <p class="field-help">
+    Escolha no calendário a data limite para uso, conforme fabricante, responsável técnico ou regra interna.
+  </p>
+</div>
+
+          <div class="form-group">
+            <label for="responsavel">Responsável</label>
+            <input
+              type="text"
+              id="responsavel"
+              name="responsavel"
+              placeholder="Exemplo: Maria"
+              required
+            >
+          </div>
+
+          <<fieldset class="form-group storage-options">
+  <legend>Local ou condição de armazenamento</legend>
+
+  <p class="field-help">
+    Escolha uma opção. Isso evita erro de digitação e padroniza a etiqueta.
+  </p>
+
+  <div class="radio-group">
+    <label class="radio-card">
+      <input
+        type="radio"
+        name="armazenamento"
+        value="Temperatura ambiente"
+        required
+      >
+      <span>Temperatura ambiente</span>
+    </label>
+
+    <label class="radio-card">
+      <input
+        type="radio"
+        name="armazenamento"
+        value="Refrigerado"
+      >
+      <span>Refrigerado</span>
+    </label>
+
+    <label class="radio-card">
+      <input
+        type="radio"
+        name="armazenamento"
+        value="Congelado"
+      >
+      <span>Congelado</span>
+    </label>
+  </div>
+</fieldset>
+
+          <div class="form-group">
+            <label for="observacoes">Observações</label>
+            <textarea
+              id="observacoes"
+              name="observacoes"
+              rows="4"
+              placeholder="Exemplo: manter fechado após o uso"
+            ></textarea>
+          </div>
+
+          <<div class="form-actions">
+  <button class="button button-primary" type="button" id="botaoGerarPrevia">
+    Gerar prévia
+  </button>
+
+  <button class="button button-secondary" type="reset" id="botaoLimpar">
+    Limpar campos
+  </button>
+</div>
+
+<p class="form-message" id="mensagemFormulario" aria-live="polite"></p>
+        </form>
+
+        <aside class="simulator-preview" aria-labelledby="titulo-previa">
+          <div class="preview-heading">
+            <p class="eyebrow">Prévia visual</p>
+            <h2 id="titulo-previa">Como a etiqueta ficará</h2>
+            <p>
+              Esta área mostra um modelo de etiqueta. Na próxima etapa, ela será atualizada
+              automaticamente com JavaScript.
+            </p>
+          </div>
+
+          <<div class="final-label" aria-label="Prévia da etiqueta preenchida">
+  <p class="final-label-type" id="previewTipo">TIPO DA ETIQUETA</p>
+
+  <dl>
+    <div>
+      <dt>Produto</dt>
+      <dd id="previewProduto">Nome do produto</dd>
+    </div>
+
+    <div>
+      <dt>Data e horário</dt>
+      <dd id="previewDataHora">Data e horário do processo</dd>
+    </div>
+
+    <div>
+      <dt>Validade</dt>
+      <dd id="previewValidade">Data de validade</dd>
+    </div>
+
+    <div>
+      <dt>Responsável</dt>
+      <dd id="previewResponsavel">Nome do responsável</dd>
+    </div>
+
+    <div>
+      <dt>Armazenamento</dt>
+      <dd id="previewArmazenamento">Condição escolhida</dd>
+    </div>
+
+    <div>
+      <dt>Observações</dt>
+      <dd id="previewObservacoes">Sem observações</dd>
+    </div>
+  </dl>
+</div>
+          <div class="instruction-box">
+            <h3>Etiqueta boa é etiqueta que fala rápido</h3>
+            <p>
+              Ao olhar para a etiqueta, a equipe deve entender em poucos segundos
+              se o alimento pode ser usado e quem realizou o processo.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        Projeto acadêmico de Front-end desenvolvido com HTML, CSS e JavaScript.
+      </p>
+
+      <p>
+        Foco em acessibilidade, responsividade e educação em segurança alimentar.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

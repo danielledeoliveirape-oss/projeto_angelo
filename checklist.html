@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Checklist educativo para conferir se uma etiqueta de identificação de alimentos está completa."
+  >
+
+  <title>Checklist | Projeto Rotulagem Educativa</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo-principal">
+    Pular para o conteúdo principal
+  </a>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html" aria-label="Página inicial do Projeto Rotulagem Educativa">
+        <span class="brand-icon" aria-hidden="true">▣</span>
+        <span>Projeto Rotulagem Educativa</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="tipos.html">Tipos de etiquetas</a></li>
+          <li><a href="simulador.html">Simulador</a></li>
+          <li><a href="checklist.html" aria-current="page">Checklist</a></li>
+          <li><a href="casos.html">Casos reais</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Conferência rápida</p>
+
+        <h1>Checklist da etiqueta segura</h1>
+
+        <p class="page-description">
+          Antes de usar ou guardar um alimento, confira se a etiqueta responde às perguntas
+          principais da rotina: o que é, quando foi feito, até quando pode usar, quem fez
+          e onde deve ficar armazenado.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container checklist-layout">
+        <section class="checklist-panel" aria-labelledby="titulo-checklist">
+          <div class="form-heading">
+            <p class="eyebrow">Marque os itens</p>
+            <h2 id="titulo-checklist">A etiqueta está completa?</h2>
+            <p>
+              Marque cada item que aparece corretamente na etiqueta. O resultado será atualizado
+              para ajudar a equipe a perceber o que ainda falta.
+            </p>
+          </div>
+
+          <form id="formChecklist">
+            <fieldset class="checklist-fieldset">
+              <legend>Itens obrigatórios da etiqueta</legend>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>Tem o nome do produto ou preparação</span>
+              </label>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>Tem a data do processo</span>
+              </label>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>Tem o horário, quando necessário</span>
+              </label>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>Tem a validade ou prazo de uso</span>
+              </label>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>Tem o nome do responsável</span>
+              </label>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>Tem a condição de armazenamento</span>
+              </label>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>A letra está legível</span>
+              </label>
+
+              <label class="check-item">
+                <input type="checkbox" name="itemChecklist">
+                <span>A categoria da etiqueta aparece por texto, não apenas por cor</span>
+              </label>
+            </fieldset>
+
+            <div class="form-actions">
+              <button class="button button-secondary" type="reset" id="limparChecklist">
+                Limpar checklist
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <aside class="checklist-result" aria-labelledby="titulo-resultado">
+          <p class="eyebrow">Resultado</p>
+
+          <h2 id="titulo-resultado">Situação da etiqueta</h2>
+
+          <div class="progress-box" aria-live="polite">
+            <p class="progress-number" id="checklistPontuacao">0 de 8</p>
+
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="checklistBarra"></div>
+            </div>
+
+            <p class="progress-message" id="checklistMensagem">
+              Comece marcando os itens que já aparecem na etiqueta.
+            </p>
+          </div>
+
+          <div class="education-note">
+            <h3>Por que conferir?</h3>
+            <p>
+              Na rotina de uma cozinha, a etiqueta precisa ser entendida rapidamente.
+              Quanto mais clara ela estiver, menor a chance de dúvida, retrabalho ou uso incorreto.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        Projeto acadêmico de Front-end desenvolvido com HTML, CSS e JavaScript.
+      </p>
+
+      <p>
+        Foco em acessibilidade, responsividade e educação em segurança alimentar.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
